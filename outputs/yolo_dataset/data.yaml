@@ -1,0 +1,7 @@
+path: C:/Users/ADMIN/Desktop/study/chuyen nganh/xu ly anh/TH/lab05/outputs/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: with_mask
+  1: without_mask
