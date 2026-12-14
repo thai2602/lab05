@@ -6,7 +6,7 @@ QUICK_RUN = False          # True: chạy thử nhanh (1-2 epoch), số liệu k
 
 # ----- Đường dẫn -----
 PROJECT_DIR = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_DIR / "data"                # images/*.png + annotations/*.xml. Kaggle: đổi thành /kaggle/input/...
+DATA_DIR = PROJECT_DIR / "/kaggle/input/..."                # images/*.png + annotations/*.xml. Kaggle: đổi thành /kaggle/input/...
 NEW_IMAGES_DIR = PROJECT_DIR / "new_images"    # ảnh mới cho notebook 06 (có thể trống)
 ASSETS_DIR = PROJECT_DIR / "report_assets"     # hình + bảng CSV cho báo cáo
 OUT_DIR = PROJECT_DIR / "outputs"              # file sinh ra khi chạy: split, dataset YOLO, weights, log
